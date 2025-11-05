@@ -2,6 +2,10 @@
 
 A simple React application to track office attendance, work from home days, and leaves with a calendar interface.
 
+## Live Demo
+
+🚀 [View Live Demo](https://attendancetrackerbykoustav.netlify.app/)
+
 ## Features
 
 - 📅 Interactive calendar interface
