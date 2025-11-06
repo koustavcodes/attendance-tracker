@@ -1,21 +1,26 @@
 import React from 'react';
 
-export default function DayCell({ day, dateStr, status, isToday, onClick }) {
-  if (!day) {
-    return <div className="day-cell empty" />;
-  }
+export default function DayCell({ day, status, isToday, onClick }) {
+  if (!day) return <div className="day-cell empty" />;
 
-  let dayClasses = "day-cell day";
-  if (status) {
-    dayClasses += ` ${status}`;
-  } else if (isToday) {
-    dayClasses += " today";
-  }
+  const classes = [
+    'day-cell',
+    'day',
+    status || '',
+    isToday ? 'today' : ''
+  ].filter(Boolean).join(' ');
+
+  const handleClick = (e) => {
+    e.preventDefault();
+    onClick?.();
+  };
 
   return (
     <div 
-      className={dayClasses}
-      onClick={() => onClick(day)}
+      className={classes}
+      onClick={handleClick}
+      role="button"
+      tabIndex={0}
     >
       {day}
     </div>

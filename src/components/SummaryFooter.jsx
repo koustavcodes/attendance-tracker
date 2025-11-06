@@ -1,5 +1,5 @@
 import React from 'react';
-import { ATTENDANCE_TARGET, STATUSES } from '../constants';
+import { ATTENDANCE_TARGET, STATUSES } from '../constants/index.js';
 
 export default function SummaryFooter({ attendanceCounts, userId }) {
   const progressPercent = Math.min((attendanceCounts.office / ATTENDANCE_TARGET) * 100, 100);
