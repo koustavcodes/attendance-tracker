@@ -6,7 +6,7 @@ export default function SummaryFooter({ attendanceCounts, userId }) {
 
   return (
     <div className="summary-footer">
-      <h2 className="summary-title">Office Goal</h2>
+      <h2 className="summary-title">Attendance Goal</h2>
       <p className="summary-goal">Your goal: {ATTENDANCE_TARGET} days</p>
 
       <div className="summary-progress">
